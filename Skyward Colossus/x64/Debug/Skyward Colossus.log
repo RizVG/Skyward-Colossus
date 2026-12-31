@@ -1,0 +1,104 @@
+﻿  Skipping vcpkg. (no packages)
+  Skyward Colossus.cpp
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\minwindef.h(130,9): warning C4005: 'APIENTRY': macro redefinition
+  (compiling source file 'Skyward%20Colossus.cpp')
+      C:\Visual Studio\Project 1\Skyward Colossus\packages\glfw.3.5.1\build\native\include\GLFW\glfw3.h(123,11):
+      see previous definition of 'APIENTRY'
+  
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(393,108): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(1603,133): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(1610,84): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(1611,84): warning C4244: 'argument': conversion from 'int' to 'GLfloat', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2235,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2236,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2237,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2238,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2239,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2239,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2240,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2240,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2241,51): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2241,42): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2253,127): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2253,114): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2253,216): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2253,203): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2254,131): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2254,118): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2254,220): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2254,207): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2255,129): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2255,116): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2255,219): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2255,206): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2257,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2257,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2259,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2259,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2301,25): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2301,16): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2302,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2302,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2303,51): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2303,42): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2304,51): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2304,42): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2305,201): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2305,186): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2306,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2306,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2307,87): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2307,74): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2307,174): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2307,161): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2308,85): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2308,72): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2308,172): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2308,159): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2309,260): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2309,247): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2309,347): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2309,334): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2310,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2312,100): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2312,91): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2329,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2329,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2330,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2330,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2333,28): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2333,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2335,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2335,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2338,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2338,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2339,29): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2339,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2340,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2340,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2341,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2341,49): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2343,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2343,117): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2345,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2345,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2346,58): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2346,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2347,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2347,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2348,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2348,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2348,113): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2348,101): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2349,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2349,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2349,113): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2349,101): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2384,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2384,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2386,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2386,20): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2387,53): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Visual Studio\Project 1\Skyward Colossus\Skyward Colossus.cpp(2387,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+glew32sd.lib(glew.obj) : warning LNK4099: PDB 'glew_static.pdb' was not found with 'glew32sd.lib(glew.obj)' or at 'C:\Visual Studio\Project 1\Skyward Colossus\x64\Debug\glew_static.pdb'; linking object as if no debug info
+  Skyward Colossus.vcxproj -> C:\Visual Studio\Project 1\Skyward Colossus\x64\Debug\Skyward Colossus.exe

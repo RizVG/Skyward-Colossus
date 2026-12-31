@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Skyward Colossus\\x64\\Debug\\Skyward Colossus.obj",
+            "outputs": [
+                "Skyward Colossus\\x64\\Debug\\Skyward Colossus.cpp.obj.dt.module.json",
+                "Skyward Colossus\\x64\\Debug\\Skyward Colossus.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
